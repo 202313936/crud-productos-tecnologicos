@@ -21,7 +21,7 @@ public class ProductModel {
 	private Integer productModelId;
 
 	@Column(name = "name", nullable = false, length = 50)
-	private String namee;
+	private String name;
 
 	@Column(name = "catalog_description", columnDefinition = "TEXT")
 	private String catalogDescription;
